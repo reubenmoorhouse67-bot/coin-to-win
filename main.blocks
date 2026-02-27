@@ -1,0 +1,52 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="kqi%g*`NHqP0|JcRL6Y5">mySprite</variable><variable id="j|98lG#9ssrZKO/jVF+3">coin</variable><variable id=":FK*JPP(?+x;QED90q67">gomba</variable><variable id="wMyXfS(8ATXvjwSVoSTC">myEnemy</variable><variable type="KIND_SpriteKind" id="5i{rlI``~wK~G-wxtAE|">Player</variable><variable type="KIND_SpriteKind" id="bfb]KV!Q8Z^=x%EZSli~">Projectile</variable><variable type="KIND_SpriteKind" id="0U~*2dtoq{w*^*@=NU-1">Food</variable><variable type="KIND_SpriteKind" id="4SP#J2!5]-o4cGE{4b[|">Enemy</variable></variables><block type="pxt-on-start" id="7y=$K%2EGPP#V.Cv9Dlv" x="0" y="0"><statement name="HANDLER"><block type="gamesetbackgroundcolor" id="F-3vw`!-t)NBz92fNgi0"><value name="color"><shadow type="colorindexpicker" id="Ba6oX;$R?3]5Y;y2#HP:"><field name="index">1</field></shadow></value><next><block type="game_setgameovereffect" id="pRZnpzqyV()ULkaj1LT,"><field name="effect">effects.dissolve</field><value name="win"><shadow type="toggleWinLose" id="?i:0$`O7a78R%pQoUXx~"><field name="win">false</field></shadow></value><next><block type="game_setgameovereffect" id="LE$B(%;P~N$iT!9K4B28"><field name="effect">effects.smiles</field><value name="win"><shadow type="toggleWinLose" id="G)8g-C{]R=tmh!GU^I8W"><field name="win">true</field></shadow></value><next><block type="variables_set" id="*^uv]2#j}yU=*jN5:~qN"><field name="VAR" id="kqi%g*`NHqP0|JcRL6Y5">mySprite</field><value name="VALUE"><shadow type="math_number" id="j*Y6vZMwjhFN(+4#kvy-"><field name="NUM">0</field></shadow><block type="spritescreate" id="TCTeS{Bx_,:7m)/`r}N`"><value name="img"><shadow type="screen_image_picker" id="-bxQRp5)]Np0:I7OsrQD"><field name="img">img`
+. . . . . f f f f . . . . . . . 
+. . . . . f f f f . . . . . . . 
+. . . . . f f f f . . . . . . . 
+. . . . . f f f f . . . . . . . 
+. . . . . . f f . . . . . . . . 
+. . . . f f f f f f . . . . . . 
+. . . f . . f f . . f . . . . . 
+. . f . . . f f . . . f . . . . 
+. f . . . . f f . . . . f . . . 
+. . . . . . f f . . . . . . . . 
+. . . . . f f f f . . . . . . . 
+. . . . f f . . f f . . . . . . 
+. . . f f . . . . f f . . . . . 
+. . f f . . . . . . f f . . . . 
+. f f . . . . . . . . f f . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="K7a]Op0fd:88w*yGa`Ea"><field name="MEMBER">Player</field></shadow></value></block></value><next><block type="variables_set" id="Fm8Xb;93E[L/X#xMA{-5"><field name="VAR" id="j|98lG#9ssrZKO/jVF+3">coin</field><value name="VALUE"><shadow type="math_number" id="(DEP_X/1bLGfEh~GVCMI"><field name="NUM">0</field></shadow><block type="spritescreate" id="EN?ukV:2No0@mOn[|8O("><value name="img"><shadow type="screen_image_picker" id="x$6*#aa}^2eO;6fs-O.5"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . f f f f . . . . . . . 
+. . . . f 5 5 5 5 f . . . . . . 
+. . . f 5 5 4 4 5 5 f . . . . . 
+. . . f 5 4 5 5 4 5 f . . . . . 
+. . . f 5 4 5 5 4 5 f . . . . . 
+. . . f 5 4 5 5 4 5 f . . . . . 
+. . . f 5 4 5 5 4 5 f . . . . . 
+. . . f 5 4 5 5 4 5 f . . . . . 
+. . . f 5 5 4 4 5 5 f . . . . . 
+. . . . f 5 5 5 5 f . . . . . . 
+. . . . . f f f f . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="zBW;GV2;!h(Sr-avt[[E"><field name="MEMBER">Food</field></shadow></value></block></value><next><block type="game_control_sprite" id="2(,xX[D`QABD,,aE9?KR"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="eR0-3u8?=#_`3ccP*sKH"><field name="VAR" id="kqi%g*`NHqP0|JcRL6Y5">mySprite</field></block></value><value name="vx"><shadow type="spriteSpeedPicker" id="f*|f83@-=ic^]QI{e6Py"><field name="speed">100</field></shadow></value><value name="vy"><shadow type="spriteSpeedPicker" id="c$j=j#7m;M/}9]w|_4%@"><field name="speed">100</field></shadow></value><next><block type="spritesetpos" id="=Pp0FlD?h|)^|m-rb7L`"><value name="sprite"><block type="variables_get" id=".f?l~O9*A2te7*fyk!!l"><field name="VAR" id="kqi%g*`NHqP0|JcRL6Y5">mySprite</field></block></value><value name="x"><shadow type="positionPicker" id="F=^q0JH1:r?{K_ZK.-Ca"><field name="index">124</field></shadow></value><value name="y"><shadow type="positionPicker" id="#=a]V=gWe4*#m$V3zmOX"><field name="index">64</field></shadow></value><next><block type="variables_set" id="M^ZQU2}[W=qi_Qo1?e9)"><field name="VAR" id=":FK*JPP(?+x;QED90q67">gomba</field><value name="VALUE"><shadow type="math_number" id="l}1]EtcfzxW[-D_Xg4jO"><field name="NUM">0</field></shadow><block type="spritescreate" id="Rp}|T/c9L3AqAt87LDO!"><value name="img"><shadow type="screen_image_picker" id="lLOmvz0gCPn5rrUWZ4k="><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . e e e e . . . . . . 
+. . . . . e e e e e e . . . . . 
+. . . . e e e e e e e e . . . . 
+. . . e e e 1 f e 1 f e e . . . 
+. . . e e e 1 f e 1 f e e . . . 
+. . . e e e 1 f e 1 f e e . . . 
+. . . . . e e e e e e . . . . . 
+. . . . . e e e e e e . . . . . 
+. . . f f f e e e e f f f . . . 
+. . f f f f . . . . f f f f . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="gF}YVCSlu,z_,z$4ekHv"><field name="MEMBER">Enemy</field></shadow></value></block></value><next><block type="spriteFollowOtherSprite" id="gp!@xsGN!K]50~z(=T_^"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="1" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="uE2xcB58:*T@uyR9RT]k"><field name="VAR" id=":FK*JPP(?+x;QED90q67">gomba</field></block></value><value name="target"><block type="variables_get" id="euRzj(!U!/^~`vzOuQ_K"><field name="VAR" id="kqi%g*`NHqP0|JcRL6Y5">mySprite</field></block></value><value name="speed"><shadow type="math_number" id="I,_#aAYMzP~7HKtHu.Y="><field name="NUM">10</field></shadow></value></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block><block type="keyonevent" id="]W*ssJRs^-unyzR+yQ%%" x="588" y="212"><field name="button">controller.A</field><field name="event">ControllerButtonEvent.Pressed</field></block><block type="spritesoverlap" id="`7CR-,=8U@+80qEYA.5*" x="635" y="385"><value name="HANDLER_DRAG_PARAM_sprite"><block type="argument_reporter_custom" id="r#FMiEuH!2%[IB|CHoqC" deletable="false"><mutation typename="Sprite"></mutation><field name="VALUE">sprite</field></block></value><value name="kind"><shadow type="spritekind" id="MW2PRb2AiAg:qqndb@*8"><field name="MEMBER">Player</field></shadow></value><value name="HANDLER_DRAG_PARAM_otherSprite"><block type="argument_reporter_custom" id="MIiQ8{s`,hCc8!aqBEVm" deletable="false"><mutation typename="Sprite"></mutation><field name="VALUE">otherSprite</field></block></value><value name="otherKind"><shadow type="spritekind" id="9:_^_:a#0@He3$SXYdW-"><field name="MEMBER">Enemy</field></shadow></value><statement name="HANDLER"><block type="gameOver2" id="ghxWS-f)o.!Q8iq3,Khr"><value name="win"><shadow type="toggleWinLose" id="+mW]]MQ[2i;nG~MGFG-d"><field name="win">false</field></shadow></value></block></statement></block><block type="spritesoverlap" id="=*2_U,SWMEDmT[04dcRZ" x="130" y="622"><value name="HANDLER_DRAG_PARAM_sprite"><block type="argument_reporter_custom" id="2Rpu|q-61;g;2Ck:1PNa" deletable="false"><mutation typename="Sprite"></mutation><field name="VALUE">sprite</field></block></value><value name="kind"><shadow type="spritekind" id="pvE=CD:b?~TBe}e}UESu"><field name="MEMBER">Player</field></shadow></value><value name="HANDLER_DRAG_PARAM_otherSprite"><block type="argument_reporter_custom" id="HNL#xPu,-d{^lQ0/$fYe" deletable="false"><mutation typename="Sprite"></mutation><field name="VALUE">otherSprite</field></block></value><value name="otherKind"><shadow type="spritekind" id="QILhGgfN;Q52*[|W1_X."><field name="MEMBER">Food</field></shadow></value><statement name="HANDLER"><block type="music_playable_play" id=".X2OHGLHvzQF[TyG)sRf"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_melody_playable" id="@s_5bIA%?JI+3p`0a?@2"><field name="melody">music.baDing</field></shadow></value><next><block type="gameOver2" id="c1%sr9F,],*|_X]3o/NF"><value name="win"><shadow type="toggleWinLose" id="|*%h3Bxpx6QTS-^w1bi5"><field name="win">true</field></shadow></value></block></next></block></statement></block></xml>
